@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Variable-Magic-0.64.tar.gz",
+      "gost12": "1e57bce43c7cf3702a548b85d506030e5e50cf4e61eadbbc436fefa373950e7f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Variable-Magic-0.64.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/V/VP/VPIT/Variable-Magic-0.64.tar.gz",
+      "sha256": "9f7853249c9ea3b4df92fb6b790c03a60680fc029f44c8bf9894dccf019516bd",
+      "size": 76158,
+      "token": "https://cpan.metacpan.org/authors/id/V/VP/VPIT/Variable-Magic-0.64.tar.gz",
+      "wanted": "Variable-Magic-0.64.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Variable-Magic",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.64-1",
+    "name": "perl-Variable-Magic",
+    "release": "1",
+    "version": "0.64"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Variable-Magic.spec",
+    "gost12": "88a188d222acd0c30c87ff8db49b0bb69caf4d7e07b1078741b004a684dd0cd3",
+    "preprocessed_sha256": "35eab951d47cc258dfb06a9a0868d00696354417c4b9c7462ec10590d5d64359",
+    "sha256": "5e471763bc69214dfda0bcc43e27af5a0bf7b72e380c80f1cd52312d846546d6"
+  }
+}

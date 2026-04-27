@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-variable-magic:perl-variable-magic:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "make",
+      "perl",
+      "perl-devel"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(XSLoader)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Variable-Magic@0.64-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "7e3607829b9ff8b7891e2ff48a6c2ca5ae00e2d7ab2c7ef579e8c0580bddb869",
+  "metadata_format": 2,
+  "package_dir": "perl-Variable-Magic",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Variable-Magic.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Variable-Magic-0.64.tar.gz",
+        "gost12": "1e57bce43c7cf3702a548b85d506030e5e50cf4e61eadbbc436fefa373950e7f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Variable-Magic-0.64.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/V/VP/VPIT/Variable-Magic-0.64.tar.gz",
+        "sha256": "9f7853249c9ea3b4df92fb6b790c03a60680fc029f44c8bf9894dccf019516bd",
+        "size": 76158,
+        "token": "https://cpan.metacpan.org/authors/id/V/VP/VPIT/Variable-Magic-0.64.tar.gz",
+        "wanted": "Variable-Magic-0.64.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.64-1",
+    "gost12": "88a188d222acd0c30c87ff8db49b0bb69caf4d7e07b1078741b004a684dd0cd3",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Variable-Magic",
+    "preprocessed_sha256": "35eab951d47cc258dfb06a9a0868d00696354417c4b9c7462ec10590d5d64359",
+    "release": "1",
+    "sha256": "5e471763bc69214dfda0bcc43e27af5a0bf7b72e380c80f1cd52312d846546d6",
+    "summary": "Associate user-defined magic to variables from Perl",
+    "url": "https://metacpan.org/release/Variable-Magic",
+    "version": "0.64"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
